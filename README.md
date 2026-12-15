@@ -31,7 +31,7 @@ albo ręcznie usuń ten plik.
 - Po aktualizacji gry instalator może odmówić instalacji (inna wersja `palinn2.exe`) – wtedy potrzebna będzie nowa wersja spolszczenia.
 
 ## O projekcie
-Tłumaczenie i narzędzia: **bezafalafell**, z pomocą AI (Claude, Anthropic) przy tłumaczeniu, grafikach i instalatorze.
+Tłumaczenie i narzędzia: **bezafalafell** oraz **LLenka AI** (pomoc w czytaniu ekranu i wyłapywaniu błędów i literówek), z pomocą AI Claude (Anthropic) przy tłumaczeniu, grafikach i instalatorze.
 Gra należy do jej twórców. To nieoficjalny projekt fanowski, niezwiązany z Softstar ani CubeGame.
 
 Paczka zawiera przerobione grafiki z napisami (menu, banery, ekrany pomocy) oparte na grafikach gry. Gra nie ma oficjalnej polskiej wersji, a to spolszczenie jest darmowe i niekomercyjne. Jeśli właściciel praw sobie tego nie życzy, wystarczy kontakt przez [Issues](../../issues), a projekt zostanie usunięty.
